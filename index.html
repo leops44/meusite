@@ -3,8 +3,44 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>NOROESTE ENGENHARIA | Energia Solar - Cacoal RO</title>
-    <meta name="description" content="Mais de 400 usinas solares instaladas em Cacoal e região.">
+    <script>
+        // Links antigos do blog (?post=, ?page= ou #post=) agora abrem na página /blog/
+        (function () {
+            var q = new URLSearchParams(location.search);
+            if (q.has('post') || q.has('page') || location.hash.indexOf('#post=') === 0) {
+                location.replace('/blog/' + location.search + location.hash);
+            }
+        })();
+    </script>
+    <title>Energia Solar em Cacoal RO | Noroeste Engenharia</title>
+    <meta name="description" content="Projeto, instalação e homologação de energia solar em Cacoal e Rondônia desde 2018. Mais de 400 usinas instaladas. Peça seu orçamento pelo WhatsApp.">
+    <link rel="canonical" href="https://noroesteengenharia.com.br/">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Energia Solar em Cacoal RO | Noroeste Engenharia">
+    <meta property="og:description" content="Projeto, instalação e homologação de energia solar em Cacoal e Rondônia desde 2018. Peça seu orçamento pelo WhatsApp.">
+    <meta property="og:url" content="https://noroesteengenharia.com.br/">
+    <meta property="og:image" content="https://i.ibb.co/0RDnh9Jw/dji-fly-20260110-063154-44-1768041503995-photo-optimized.jpg">
+    <link rel="icon" href="https://i.ibb.co/sJdSDBTY/IMG-9056.png">
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "LocalBusiness",
+        "name": "Noroeste Engenharia",
+        "description": "Projetos e instalações de energia solar fotovoltaica em Cacoal e Rondônia.",
+        "url": "https://noroesteengenharia.com.br/",
+        "image": "https://i.ibb.co/sJdSDBTY/IMG-9056.png",
+        "telephone": "+55 69 99905-8171",
+        "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "Rua Rio Negro, 1414 - Floresta",
+            "addressLocality": "Cacoal",
+            "addressRegion": "RO",
+            "addressCountry": "BR"
+        },
+        "areaServed": "Rondônia",
+        "sameAs": ["https://www.instagram.com/noroeste_engenharia"]
+    }
+    </script>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
     <style>
         :root {
@@ -84,6 +120,30 @@
         }
         nav a { color: #1A1A1A; font-weight: 500; text-decoration: none; }
 
+        .hero h1 { font-size: 4rem; line-height: 1.15; }
+        .hero h2 { font-size: 2.4rem; margin-top: 10px; }
+        .hero p { font-size: 1.4rem; margin: 25px 0; }
+        .duas-colunas { display: grid; grid-template-columns: 1fr 1fr; gap: 4rem; align-items: center; }
+        .sobre-texto { text-align: justify; font-size: 1.08rem; }
+        .sobre-texto p { margin-bottom: 1rem; }
+        .sobre-img { width: 100%; height: auto; border-radius: 16px; }
+        .bg-claro { background: #f8f9fa; }
+        .contato { background: linear-gradient(135deg, var(--primary), #1A1A1A); color: white; }
+        .contato .section-title { color: white; }
+        .contato .duas-colunas { max-width: 1200px; margin: auto; align-items: start; }
+        .contato input { width: 100%; padding: 15px; margin-bottom: 12px; border-radius: 10px; border: none; font-size: 1rem; }
+        .btn-branco { background: white; color: var(--primary); display: inline-block; }
+        .btn-largo { width: 100%; padding: 18px; border: none; font-size: 1rem; cursor: pointer; }
+        .blog-cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 1.8rem; margin-bottom: 2.5rem; }
+        .blog-card { background: white; border-radius: 12px; overflow: hidden; box-shadow: 0 4px 14px rgba(0,0,0,0.08); text-decoration: none; color: #333; display: block; }
+        .blog-card img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; display: block; }
+        .blog-card div { padding: 1rem 1.2rem 1.4rem; }
+        .blog-card h3 { font-size: 1.1rem; line-height: 1.35; color: var(--dark); margin-bottom: .4rem; }
+        .blog-card small { color: #777; }
+        .centro { text-align: center; }
+        footer { text-align: center; padding: 2rem 5%; background: #1A1A1A; color: #ccc; font-size: .95rem; }
+        footer a { color: #fff; }
+
         /* Responsivo - Celular */
         @media (max-width: 768px) {
             .logo img { height: 68px; margin-bottom: 4px; }
@@ -93,6 +153,8 @@
             section { padding: 65px 6%; }
             .section-title { font-size: 2.1rem; }
             .nav-links { gap: 0.85rem; font-size: 0.86rem; }
+            .duas-colunas { grid-template-columns: 1fr; gap: 2rem; }
+            .sobre-texto { text-align: left; }
         }
     </style>
 </head>
@@ -108,7 +170,7 @@
                 <li><a href="#sobre">Sobre</a></li>
                 <li><a href="#portfolio">Portfólio</a></li>
                 <li><a href="#backup">Baterias</a></li>
-                <li><a href="#blog">Blog</a></li>
+                <li><a href="/blog/">Blog</a></li>
                 <li><a href="#contato">Contato</a></li>
             </ul>
         </nav>
@@ -116,20 +178,20 @@
     <!-- HERO -->
     <section id="home" class="hero">
         <div>
-            <h1 style="font-size: 4rem;">NOROESTE ENGENHARIA</h1>
-            <h2 style="font-size: 2.4rem; margin-top: 10px;">ENERGIA SOLAR</h2>
-            <p style="font-size: 1.4rem; margin: 25px 0;">Mais de 400 usinas instaladas em Cacoal e região</p>
+            <h1>NOROESTE ENGENHARIA</h1>
+            <h2>ENERGIA SOLAR</h2>
+            <p>Mais de 400 usinas instaladas em Cacoal e região</p>
             <a href="#contato" class="btn">SOLICITAR ORÇAMENTO</a>
         </div>
     </section>
     <!-- SOBRE -->
     <section id="sobre">
         <h2 class="section-title">Sobre a Noroeste Engenharia</h2>
-        <div style="display:grid; grid-template-columns:1fr 1fr; gap:4rem; align-items:center;">
+        <div class="duas-colunas">
             <div>
-                <img src="https://i.ibb.co/twFd42CF/2025-12-22-13-18-49-478.png" alt="Noroeste Engenharia" style="width:100%; border-radius:16px;">
+                <img src="https://i.ibb.co/twFd42CF/2025-12-22-13-18-49-478.png" alt="Equipe da Noroeste Engenharia em obra de energia solar" class="sobre-img" loading="lazy">
             </div>
-            <div style="text-align: justify; font-size: 1.08rem;">
+            <div class="sobre-texto">
                 <p>Atuando desde <strong>2018</strong>, a Noroeste Engenharia é referência em projetos e instalações de energia solar fotovoltaica em Cacoal e todo o estado de Rondônia.</p>
                 <p>Já são <strong>mais de 400 usinas instaladas</strong> com excelência técnica e compromisso de longo prazo com nossos clientes.</p>
                 <p>Nosso maior diferencial é o acompanhamento completo: desde o dimensionamento técnico, instalação profissional, homologação na concessionária e, principalmente, o excelente <strong>pós-venda</strong>, oferecendo suporte contínuo ao cliente.</p>
@@ -150,51 +212,76 @@
         </div>
     </section>
     <!-- BATERIAS -->
-    <section id="backup" style="background:#f8f9fa;">
+    <section id="backup" class="bg-claro">
         <h2 class="section-title">Sistemas com Baterias e Backup</h2>
         <div class="grid">
             <div><blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/reel/DYHhXSHhg7c/" data-instgrm-version="14"></blockquote></div>
             <div><blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/reel/DXwYhsKhlll/" data-instgrm-version="14"></blockquote></div>
         </div>
     </section>
-    <!-- BLOG (Soro) -->
-    <section id="blog" style="background:#f8f9fa;">
-        <h2 class="section-title">Blog</h2>
-        <div id="soro-blog"></div>
+    <!-- BLOG: só as 3 matérias mais recentes. O blog completo (Soro) fica em /blog/ -->
+    <section id="blog">
+        <h2 class="section-title">Últimas do Blog</h2>
+        <div id="ultimos-posts" class="blog-cards"></div>
+        <div class="centro"><a href="/blog/" class="btn">VER BLOG</a></div>
     </section>
     <!-- CONTATO -->
-    <section id="contato" style="background: linear-gradient(135deg, var(--primary), #1A1A1A); color:white;">
-        <h2 class="section-title" style="color:white;">Peça seu Orçamento</h2>
-        <div style="display:grid; grid-template-columns:1fr 1fr; gap:4rem; max-width:1200px; margin:auto;">
+    <section id="contato" class="contato">
+        <h2 class="section-title">Peça seu Orçamento</h2>
+        <div class="duas-colunas">
             <div>
                 <h3>📍 Rua Rio Negro 1414, Floresta, Cacoal/RO</h3>
                 <p style="margin:15px 0 20px;">Entre em contato e receba uma proposta personalizada.</p>
-                <a href="https://wa.me/5569999058171" target="_blank" class="btn" style="background:white; color:var(--primary);">Falar no WhatsApp</a>
+                <a href="https://wa.me/5569999058171?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20quero%20um%20or%C3%A7amento%20de%20energia%20solar." target="_blank" rel="noopener" class="btn btn-branco"><i class="fab fa-whatsapp"></i> Falar no WhatsApp</a>
             </div>
             <form id="leadForm" onsubmit="enviarParaWhatsApp(event)">
-                <input type="text" id="nome" placeholder="Nome completo" required style="width:100%; padding:15px; margin-bottom:12px; border-radius:10px;">
-                <input type="tel" id="telefone" placeholder="WhatsApp" required style="width:100%; padding:15px; margin-bottom:12px; border-radius:10px;">
-                <input type="number" id="consumo" placeholder="Consumo médio mensal (kWh)" required style="width:100%; padding:15px; margin-bottom:12px; border-radius:10px;">
-                <button type="submit" class="btn" style="width:100%; padding:18px;">ENVIAR SOLICITAÇÃO</button>
+                <input type="text" id="nome" placeholder="Nome completo" aria-label="Nome completo" autocomplete="name" required>
+                <input type="tel" id="telefone" placeholder="WhatsApp" aria-label="WhatsApp" autocomplete="tel" required>
+                <input type="number" id="consumo" placeholder="Consumo médio mensal (kWh)" aria-label="Consumo médio mensal em kWh" inputmode="numeric" required>
+                <button type="submit" class="btn btn-largo">ENVIAR SOLICITAÇÃO</button>
             </form>
         </div>
     </section>
     <footer>
         <p>© 2026 Noroeste Engenharia - Energia Solar • Cacoal, RO</p>
-        <p>Instagram: <a href="https://www.instagram.com/noroeste_engenharia" target="_blank" style="color:var(--primary)">@noroeste_engenharia</a></p>
+        <p>Instagram: <a href="https://www.instagram.com/noroeste_engenharia" target="_blank" rel="noopener">@noroeste_engenharia</a></p>
     </footer>
-    <a href="https://wa.me/5569999058171" target="_blank" class="whatsapp-float">
+    <a href="https://wa.me/5569999058171?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20quero%20um%20or%C3%A7amento%20de%20energia%20solar." target="_blank" rel="noopener" class="whatsapp-float" aria-label="Falar no WhatsApp">
         <i class="fab fa-whatsapp"></i>
     </a>
-    <!-- Script do Soro Blog -->
-    <script src="https://app.trysoro.com/api/embed/4f54f0b7-a713-49d3-9179-5cf0847b76c3" defer></script>
+    <!-- 3 matérias mais recentes do Soro (o blog completo fica em /blog/) -->
+    <script>
+        (function () {
+            var box = document.getElementById('ultimos-posts');
+            fetch('https://app.trysoro.com/api/embed/4f54f0b7-a713-49d3-9179-5cf0847b76c3/articles?page=1')
+                .then(function (r) { return r.json(); })
+                .then(function (data) {
+                    (data.articles || []).slice(0, 3).forEach(function (a) {
+                        var link = document.createElement('a');
+                        link.className = 'blog-card';
+                        link.href = '/blog/?post=' + encodeURIComponent(a.slug);
+                        if (a.image) {
+                            var img = document.createElement('img');
+                            img.src = a.image; img.alt = a.title || ''; img.loading = 'lazy';
+                            link.appendChild(img);
+                        }
+                        var info = document.createElement('div');
+                        var h = document.createElement('h3'); h.textContent = a.title || '';
+                        var d = document.createElement('small'); d.textContent = a.date || '';
+                        info.appendChild(h); info.appendChild(d); link.appendChild(info);
+                        box.appendChild(link);
+                    });
+                })
+                .catch(function () { /* se falhar, fica só o botão VER BLOG */ });
+        })();
+    </script>
     <script async src="//www.instagram.com/embed.js"></script>
     <script>
         function enviarParaWhatsApp(e) {
             e.preventDefault();
             const nome = document.getElementById('nome').value;
-            const msg = `Olá! Vim pelo site.%0A%0ANome: ${nome}%0ATelefone: ${document.getElementById('telefone').value}%0AConsumo: ${document.getElementById('consumo').value} kWh`;
-            window.open(`https://wa.me/5569999058171?text=${msg}`, '_blank');
+            const msg = `Olá! Vim pelo site.\n\nNome: ${nome}\nTelefone: ${document.getElementById('telefone').value}\nConsumo: ${document.getElementById('consumo').value} kWh`;
+            window.open(`https://wa.me/5569999058171?text=${encodeURIComponent(msg)}`, '_blank');
             alert(`✅ Obrigado, ${nome.split(' ')[0]}!`);
             e.target.reset();
         }
