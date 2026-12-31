@@ -13,14 +13,14 @@
         })();
     </script>
     <title>Energia Solar em Cacoal RO | Noroeste Engenharia</title>
-    <meta name="description" content="Projeto, instalação e homologação de energia solar em Cacoal e Rondônia desde 2018. Mais de 400 usinas instaladas. Peça seu orçamento pelo WhatsApp.">
+    <meta name="description" content="Projeto, instalação e homologação de energia solar em Cacoal e Rondônia desde 2018. Mais de 600 usinas projetadas e instaladas. Peça seu orçamento pelo WhatsApp.">
     <link rel="canonical" href="https://noroesteengenharia.com.br/">
     <meta property="og:type" content="website">
     <meta property="og:title" content="Energia Solar em Cacoal RO | Noroeste Engenharia">
     <meta property="og:description" content="Projeto, instalação e homologação de energia solar em Cacoal e Rondônia desde 2018. Peça seu orçamento pelo WhatsApp.">
     <meta property="og:url" content="https://noroesteengenharia.com.br/">
-    <meta property="og:image" content="https://i.ibb.co/0RDnh9Jw/dji-fly-20260110-063154-44-1768041503995-photo-optimized.jpg">
-    <link rel="icon" href="https://i.ibb.co/sJdSDBTY/IMG-9056.png">
+    <meta property="og:image" content="https://noroesteengenharia.com.br/img/capa.webp">
+    <link rel="icon" type="image/png" href="/img/logo-noroeste.png">
     <script type="application/ld+json">
     {
         "@context": "https://schema.org",
@@ -28,7 +28,14 @@
         "name": "Noroeste Engenharia",
         "description": "Projetos e instalações de energia solar fotovoltaica em Cacoal e Rondônia.",
         "url": "https://noroesteengenharia.com.br/",
-        "image": "https://i.ibb.co/sJdSDBTY/IMG-9056.png",
+        "image": "https://noroesteengenharia.com.br/img/logo-noroeste.png",
+        "logo": "https://noroesteengenharia.com.br/img/logo-noroeste.png",
+        "email": "contato@noroesteengenharia.com.br",
+        "taxID": "30.017.906/0001-80",
+        "openingHoursSpecification": [
+            { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"], "opens": "08:00", "closes": "18:00" },
+            { "@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": "08:00", "closes": "12:00" }
+        ],
         "telephone": "+55 69 99905-8171",
         "address": {
             "@type": "PostalAddress",
@@ -41,14 +48,19 @@
         "sameAs": ["https://www.instagram.com/noroeste_engenharia"]
     }
     </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:wght@600;700&family=Barlow:wght@400;500;600&display=swap">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
     <style>
         :root {
-            --primary: #2C3E50;
-            --dark: #1A1A1A;
+            --primary: #067a7a;   /* verde-azulado do logo, escurecido para leitura */
+            --accent: #06b8b7;    /* verde-azulado do logo */
+            --dark: #111111;
         }
         * { margin: 0; padding: 0; box-sizing: border-box; }
-        body { font-family: 'Segoe UI', system-ui, sans-serif; line-height: 1.7; color: #333; }
+        body { font-family: 'Barlow', 'Segoe UI', system-ui, sans-serif; line-height: 1.65; color: #333; font-size: 17px; }
+        h1, h2, h3, .section-title, .numeros strong, .btn { font-family: 'Barlow Semi Condensed', 'Barlow', sans-serif; }
         header {
             background: #f8f9fa;
             box-shadow: 0 2px 10px rgba(0,0,0,0.1);
@@ -60,31 +72,26 @@
        
         nav {
             display: flex;
-            flex-direction: column;
             align-items: center;
-            padding: 0.6rem 5% 0.5rem;
+            justify-content: space-between;
+            padding: 0.7rem 5%;
             max-width: 1400px;
             margin: 0 auto;
         }
-       
-        .logo img {
-            height: 72px;
-            width: auto;
-            margin-bottom: 4px;
-        }
+        .logo img { height: 46px; width: auto; display: block; }
         .nav-links {
             display: flex;
-            gap: 0.9rem;
+            gap: 1.6rem;
             list-style: none;
-            flex-wrap: wrap;
-            justify-content: center;
-            font-size: 0.86rem;
+            font-size: 0.95rem;
         }
+        .nav-links a:hover { color: var(--primary); }
+        .menu-btn { display: none; background: none; border: none; font-size: 1.6rem; color: var(--dark); cursor: pointer; padding: 4px 8px; }
         .hero {
-            height: 100vh;
-            background: linear-gradient(rgba(0,0,0,0.65), rgba(0,0,0,0.65)), url('https://i.ibb.co/0RDnh9Jw/dji-fly-20260110-063154-44-1768041503995-photo-optimized.jpg') center/cover no-repeat;
-            display: flex; align-items: center; justify-content: center; text-align: center; color: white;
-            margin-top: 115px;
+            min-height: 88vh;
+            background: linear-gradient(90deg, rgba(10,20,22,0.85) 0%, rgba(10,20,22,0.55) 60%, rgba(10,20,22,0.35) 100%), url('/img/capa.webp') center/cover no-repeat;
+            display: flex; align-items: center; justify-content: flex-start; text-align: left; color: white; max-width: none; padding-left: max(5%, calc((100% - 1240px) / 2));
+            margin-top: 66px;
         }
        
         section { padding: 90px 5%; max-width: 1400px; margin: 0 auto; }
@@ -95,13 +102,6 @@
             grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
             gap: 1.8rem;
         }
-        .instagram-media {
-            width: 100% !important;
-            max-width: 100% !important;
-            margin: 0 auto;
-            border-radius: 12px;
-            overflow: hidden;
-        }
         .whatsapp-float {
             position: fixed; bottom: 25px; right: 25px;
             background: #25D366; color: white;
@@ -111,6 +111,7 @@
             z-index: 9999; text-decoration: none;
         }
         .btn {
+            display: inline-block;
             padding: 16px 40px;
             background: var(--primary);
             color: white;
@@ -119,16 +120,29 @@
             font-weight: 600;
         }
         nav a { color: #1A1A1A; font-weight: 500; text-decoration: none; }
+        .numeros { background: var(--dark); color: white; max-width: none; padding: 34px 5%; }
+        .numeros ul { list-style: none; display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.5rem; max-width: 1200px; margin: 0 auto; text-align: center; }
+        .numeros strong { display: block; font-size: 2rem; color: var(--accent); line-height: 1.2; }
+        .numeros span { font-size: .95rem; color: #ddd; }
 
-        .hero h1 { font-size: 4rem; line-height: 1.15; }
-        .hero h2 { font-size: 2.4rem; margin-top: 10px; }
-        .hero p { font-size: 1.4rem; margin: 25px 0; }
+        .hero .conteudo { max-width: 640px; }
+        .hero .selo { display: inline-block; background: rgba(6,184,183,0.18); border: 1px solid var(--accent); color: #c9fbfa; padding: 4px 14px; border-radius: 50px; font-size: .95rem; margin-bottom: 1rem; }
+        .hero h1 { font-size: 3.4rem; line-height: 1.05; }
+        .hero p { font-size: 1.25rem; margin: 1.2rem 0 2rem; color: #e8eeee; }
+        .hero .botoes { display: flex; gap: 12px; flex-wrap: wrap; }
+        .btn-whats { background: #25D366; }
+        .btn-contorno { background: transparent; border: 2px solid white; }
+        .passos { list-style: none; display: grid; grid-template-columns: repeat(4, 1fr); gap: 1rem; margin-top: 3rem; }
+        .passos li { background: #f4f7f7; border-radius: 12px; padding: 1.2rem; }
+        .passos i { color: var(--primary); font-size: 1.5rem; margin-bottom: .5rem; display: block; }
+        .passos strong { display: block; color: var(--dark); font-size: 1.05rem; }
+        .passos span { font-size: .95rem; color: #555; }
         .duas-colunas { display: grid; grid-template-columns: 1fr 1fr; gap: 4rem; align-items: center; }
         .sobre-texto { text-align: justify; font-size: 1.08rem; }
         .sobre-texto p { margin-bottom: 1rem; }
         .sobre-img { width: 100%; height: auto; border-radius: 16px; }
         .bg-claro { background: #f8f9fa; }
-        .contato { background: linear-gradient(135deg, var(--primary), #1A1A1A); color: white; }
+        .contato { background: linear-gradient(135deg, var(--primary), #111111); color: white; max-width: none; }
         .contato .section-title { color: white; }
         .contato .duas-colunas { max-width: 1200px; margin: auto; align-items: start; }
         .contato input { width: 100%; padding: 15px; margin-bottom: 12px; border-radius: 10px; border: none; font-size: 1rem; }
@@ -141,18 +155,49 @@
         .blog-card h3 { font-size: 1.1rem; line-height: 1.35; color: var(--dark); margin-bottom: .4rem; }
         .blog-card small { color: #777; }
         .centro { text-align: center; }
-        footer { text-align: center; padding: 2rem 5%; background: #1A1A1A; color: #ccc; font-size: .95rem; }
-        footer a { color: #fff; }
+        footer { background: #111111; color: #ccc; font-size: .95rem; padding: 50px 5% 25px; }
+        .rodape { display: grid; grid-template-columns: 1.2fr 1fr 1fr; gap: 2.5rem; max-width: 1200px; margin: 0 auto 2rem; }
+        .rodape h4 { color: white; margin-bottom: .7rem; font-size: 1rem; }
+        .rodape p { margin-bottom: .35rem; }
+        .rodape .logo-rodape { height: 44px; width: auto; background: white; padding: 6px 10px; border-radius: 8px; margin-bottom: .8rem; }
+        footer a { color: #fff; text-decoration: none; }
+        footer a:hover { color: var(--accent); }
+        .copy { text-align: center; border-top: 1px solid #333; padding-top: 1.2rem; font-size: .85rem; color: #999; }
 
+        .galeria { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1rem; }
+        .galeria figure { margin: 0; border-radius: 12px; overflow: hidden; background: #f1f3f4; box-shadow: 0 4px 14px rgba(0,0,0,0.08); }
+        .galeria img { width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; display: block; transition: transform .3s; }
+        .galeria a:hover img { transform: scale(1.04); }
+        .galeria figcaption { padding: .6rem .8rem; font-size: .85rem; color: #555; line-height: 1.4; }
+        .galeria figcaption strong { display: block; color: var(--dark); font-size: .92rem; }
+        .galeria .destaque { grid-column: span 2; grid-row: span 2; }
+        .galeria .destaque { display: flex; flex-direction: column; }
+        .galeria .destaque a { display: block; flex: 1; min-height: 0; }
+        .galeria .destaque img { height: 100%; aspect-ratio: auto; }
+        .galeria-hibridos img { aspect-ratio: 3 / 4; }
+        .intro-secao { text-align: center; max-width: 700px; margin: -1.5rem auto 2.2rem; font-size: 1.08rem; color: #444; }
+        .nota-geracao { text-align: center; font-size: .82rem; color: #777; margin-top: 1rem; }
         /* Responsivo - Celular */
+        @media (max-width: 1024px) { .galeria { grid-template-columns: repeat(3, 1fr); } }
         @media (max-width: 768px) {
-            .logo img { height: 68px; margin-bottom: 4px; }
-            .hero { height: 85vh; margin-top: 108px; }
-            .hero h1 { font-size: 2.55rem; }
-            .hero h2 { font-size: 1.9rem; }
+            .logo img { height: 40px; }
+            .menu-btn { display: block; }
+            .nav-links { display: none; position: absolute; top: 100%; left: 0; right: 0; flex-direction: column; gap: 0; background: #f8f9fa; box-shadow: 0 8px 14px rgba(0,0,0,0.1); font-size: 1.05rem; }
+            .nav-links.aberto { display: flex; }
+            .nav-links li a { display: block; padding: 14px 6%; border-top: 1px solid #e5e5e5; }
+            .hero { min-height: 80vh; margin-top: 60px; padding-left: 6%; }
+            .numeros ul { grid-template-columns: 1fr 1fr; }
+            .galeria { grid-template-columns: 1fr 1fr; gap: .7rem; }
+            .galeria figcaption { font-size: .78rem; }
+            .galeria figcaption strong { font-size: .84rem; }
+            .numeros strong { font-size: 1.6rem; }
+            .rodape { grid-template-columns: 1fr; gap: 1.8rem; text-align: center; }
+            .hero h1 { font-size: 2.3rem; }
+            .hero p { font-size: 1.08rem; }
+            .hero .btn { padding: 14px 24px; }
+            .passos { grid-template-columns: 1fr 1fr; }
             section { padding: 65px 6%; }
             .section-title { font-size: 2.1rem; }
-            .nav-links { gap: 0.85rem; font-size: 0.86rem; }
             .duas-colunas { grid-template-columns: 1fr; gap: 2rem; }
             .sobre-texto { text-align: left; }
         }
@@ -162,10 +207,9 @@
     <!-- HEADER -->
     <header>
         <nav>
-            <div class="logo">
-                <img src="https://i.ibb.co/sJdSDBTY/IMG-9056.png" alt="Noroeste Engenharia">
-            </div>
-            <ul class="nav-links">
+            <a href="/" class="logo"><img src="/img/logo-noroeste.png" alt="Noroeste Engenharia" width="139" height="46"></a>
+            <button class="menu-btn" aria-label="Abrir menu" aria-expanded="false" onclick="var m=document.querySelector('.nav-links');var a=m.classList.toggle('aberto');this.setAttribute('aria-expanded',a);"><i class="fas fa-bars"></i></button>
+            <ul class="nav-links" onclick="this.classList.remove('aberto')">
                 <li><a href="#home">Início</a></li>
                 <li><a href="#sobre">Sobre</a></li>
                 <li><a href="#portfolio">Portfólio</a></li>
@@ -177,47 +221,78 @@
     </header>
     <!-- HERO -->
     <section id="home" class="hero">
-        <div>
-            <h1>NOROESTE ENGENHARIA</h1>
-            <h2>ENERGIA SOLAR</h2>
-            <p>Mais de 400 usinas instaladas em Cacoal e região</p>
-            <a href="#contato" class="btn">SOLICITAR ORÇAMENTO</a>
+        <div class="conteudo">
+            <span class="selo">Noroeste Engenharia · desde 2018</span>
+            <h1>Energia solar em Cacoal e em toda Rondônia</h1>
+            <p>Projeto, instalação, homologação na concessionária e pós-venda. Mais de 600 usinas projetadas e instaladas.</p>
+            <div class="botoes">
+                <a href="https://wa.me/5569999058171?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20quero%20um%20or%C3%A7amento%20de%20energia%20solar." target="_blank" rel="noopener" class="btn btn-whats"><i class="fab fa-whatsapp"></i> Pedir orçamento no WhatsApp</a>
+                <a href="#portfolio" class="btn btn-contorno">Ver obras</a>
+            </div>
         </div>
+    </section>
+    <!-- NÚMEROS -->
+    <section class="numeros" aria-label="A Noroeste em números">
+        <ul>
+            <li><strong>+600</strong><span>usinas projetadas e instaladas</span></li>
+            <li><strong>Desde 2018</strong><span>no mercado solar</span></li>
+            <li><strong>Pós-venda</strong><span>suporte contínuo ao cliente</span></li>
+            <li><strong>Rondônia</strong><span>Cacoal e todo o estado</span></li>
+        </ul>
     </section>
     <!-- SOBRE -->
     <section id="sobre">
         <h2 class="section-title">Sobre a Noroeste Engenharia</h2>
         <div class="duas-colunas">
             <div>
-                <img src="https://i.ibb.co/twFd42CF/2025-12-22-13-18-49-478.png" alt="Equipe da Noroeste Engenharia em obra de energia solar" class="sobre-img" loading="lazy">
+                <img src="/img/sobre.webp" alt="Usina solar em telhado cerâmico instalada pela Noroeste Engenharia" class="sobre-img" width="1000" height="750" loading="lazy">
             </div>
             <div class="sobre-texto">
                 <p>Atuando desde <strong>2018</strong>, a Noroeste Engenharia é referência em projetos e instalações de energia solar fotovoltaica em Cacoal e todo o estado de Rondônia.</p>
-                <p>Já são <strong>mais de 400 usinas instaladas</strong> com excelência técnica e compromisso de longo prazo com nossos clientes.</p>
+                <p>Já são <strong>mais de 600 usinas projetadas e instaladas</strong> com excelência técnica e compromisso de longo prazo com nossos clientes.</p>
                 <p>Nosso maior diferencial é o acompanhamento completo: desde o dimensionamento técnico, instalação profissional, homologação na concessionária e, principalmente, o excelente <strong>pós-venda</strong>, oferecendo suporte contínuo ao cliente.</p>
                 <p>Trabalhamos com os melhores equipamentos do mercado e oferecemos soluções completas: sistemas On-Grid, Off-Grid e Híbridos com baterias de armazenamento.</p>
             </div>
         </div>
+        <ul class="passos">
+            <li><i class="fas fa-ruler-combined"></i><strong>1. Projeto</strong><span>Sistema dimensionado para o seu consumo e o seu telhado.</span></li>
+            <li><i class="fas fa-solar-panel"></i><strong>2. Instalação</strong><span>Instalação profissional, com acabamento caprichado.</span></li>
+            <li><i class="fas fa-file-signature"></i><strong>3. Homologação</strong><span>Cuidamos do pedido de conexão com a concessionária.</span></li>
+            <li><i class="fas fa-headset"></i><strong>4. Pós-venda</strong><span>Suporte contínuo depois que o sistema começa a gerar.</span></li>
+        </ul>
     </section>
-    <!-- PORTFÓLIO -->
+    <!-- PORTFÓLIO: fotos de obras (pasta img/obras) -->
     <section id="portfolio">
         <h2 class="section-title">Projetos Realizados</h2>
-        <div class="grid">
-            <div><blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/p/DSnNF81jtW8/" data-instgrm-version="14"></blockquote></div>
-            <div><blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/reel/DVRS_ueDniZ/" data-instgrm-version="14"></blockquote></div>
-            <div><blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/reel/DWCIRR2DvHS/" data-instgrm-version="14"></blockquote></div>
-            <div><blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/reel/DYXOpFaBlg9/" data-instgrm-version="14"></blockquote></div>
-            <div><blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/p/DYM1uRRDs6y/" data-instgrm-version="14"></blockquote></div>
-            <div><blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/p/CVP8vj6rFZ_/" data-instgrm-version="14"></blockquote></div>
+        <div class="galeria">
+            <figure class="destaque"><a href="/img/obras/obra-01.webp" target="_blank"><img src="/img/obras/obra-01.webp" alt="Energia solar instalada pela Noroeste Engenharia: Aviário, Cacoal/RO, 122 kWp" width="1000" height="750" loading="lazy"></a><figcaption><strong>Aviário · Cacoal/RO</strong><span>122 kWp · cerca de 13.300 kWh/mês</span></figcaption></figure>
+            <figure><a href="/img/obras/obra-02.webp" target="_blank"><img src="/img/obras/obra-02.webp" alt="Energia solar instalada pela Noroeste Engenharia: Pousada com baterias, Pimenteiras do Oeste/RO, 56,7 kWp" width="1000" height="750" loading="lazy"></a><figcaption><strong>Pousada com baterias · Pimenteiras do Oeste/RO</strong><span>Sistema híbrido · 56,7 kWp · cerca de 6.180 kWh/mês</span></figcaption></figure>
+            <figure><a href="/img/obras/obra-03.webp" target="_blank"><img src="/img/obras/obra-03.webp" alt="Energia solar instalada pela Noroeste Engenharia: Paróquia N. Sra. das Graças, Porto Velho/RO, 60 kWp" width="1000" height="750" loading="lazy"></a><figcaption><strong>Paróquia N. Sra. das Graças · Porto Velho/RO</strong><span>60 kWp · cerca de 6.540 kWh/mês</span></figcaption></figure>
+            <figure><a href="/img/obras/obra-04.webp" target="_blank"><img src="/img/obras/obra-04.webp" alt="Energia solar instalada pela Noroeste Engenharia: Comercial, Cacoal/RO, 37,2 kWp" width="1000" height="750" loading="lazy"></a><figcaption><strong>Comercial · Cacoal/RO</strong><span>37,2 kWp · cerca de 4.050 kWh/mês</span></figcaption></figure>
+            <figure><a href="/img/obras/obra-05.webp" target="_blank"><img src="/img/obras/obra-05.webp" alt="Energia solar instalada pela Noroeste Engenharia: Rural, no solo, Rolim de Moura/RO, 49,6 kWp" width="1000" height="750" loading="lazy"></a><figcaption><strong>Rural, no solo · Rolim de Moura/RO</strong><span>49,6 kWp · cerca de 5.410 kWh/mês</span></figcaption></figure>
+            <figure><a href="/img/obras/obra-06.webp" target="_blank"><img src="/img/obras/obra-06.webp" alt="Energia solar instalada pela Noroeste Engenharia: Residencial, Cacoal/RO, 14,26 kWp" width="1000" height="750" loading="lazy"></a><figcaption><strong>Residencial · Cacoal/RO</strong><span>14,26 kWp · cerca de 1.550 kWh/mês</span></figcaption></figure>
+            <figure><a href="/img/obras/obra-07.webp" target="_blank"><img src="/img/obras/obra-07.webp" alt="Energia solar instalada pela Noroeste Engenharia: Rural, no solo, Cacoal/RO, 24 kWp" width="1000" height="750" loading="lazy"></a><figcaption><strong>Rural, no solo · Cacoal/RO</strong><span>24 kWp · cerca de 2.620 kWh/mês</span></figcaption></figure>
+            <figure><a href="/img/obras/obra-08.webp" target="_blank"><img src="/img/obras/obra-08.webp" alt="Energia solar instalada pela Noroeste Engenharia: Residencial, Cacoal/RO, 11,16 kWp" width="1000" height="750" loading="lazy"></a><figcaption><strong>Residencial · Cacoal/RO</strong><span>11,16 kWp · cerca de 1.220 kWh/mês</span></figcaption></figure>
+            <figure><a href="/img/obras/obra-09.webp" target="_blank"><img src="/img/obras/obra-09.webp" alt="Energia solar instalada pela Noroeste Engenharia: Rural, no solo, Ministro Andreazza/RO, 16 kWp" width="1000" height="750" loading="lazy"></a><figcaption><strong>Rural, no solo · Ministro Andreazza/RO</strong><span>16 kWp · cerca de 1.740 kWh/mês</span></figcaption></figure>
+            <figure><a href="/img/obras/obra-10.webp" target="_blank"><img src="/img/obras/obra-10.webp" alt="Energia solar instalada pela Noroeste Engenharia: Residencial, Pimenta Bueno/RO, 14,88 kWp" width="1000" height="750" loading="lazy"></a><figcaption><strong>Residencial · Pimenta Bueno/RO</strong><span>14,88 kWp · cerca de 1.620 kWh/mês</span></figcaption></figure>
+            <figure><a href="/img/obras/obra-11.webp" target="_blank"><img src="/img/obras/obra-11.webp" alt="Energia solar instalada pela Noroeste Engenharia: Residencial, Cacoal/RO, 11,16 kWp" width="1000" height="750" loading="lazy"></a><figcaption><strong>Residencial · Cacoal/RO</strong><span>11,16 kWp · cerca de 1.220 kWh/mês</span></figcaption></figure>
+            <figure><a href="/img/obras/obra-12.webp" target="_blank"><img src="/img/obras/obra-12.webp" alt="Energia solar instalada pela Noroeste Engenharia: Residencial, Rolim de Moura/RO, 14,26 kWp" width="1000" height="750" loading="lazy"></a><figcaption><strong>Residencial · Rolim de Moura/RO</strong><span>14,26 kWp · cerca de 1.550 kWh/mês</span></figcaption></figure>
+            <figure><a href="/img/obras/obra-13.webp" target="_blank"><img src="/img/obras/obra-13.webp" alt="Energia solar instalada pela Noroeste Engenharia: Residencial, Cacoal/RO, 9,45 kWp" width="1000" height="750" loading="lazy"></a><figcaption><strong>Residencial · Cacoal/RO</strong><span>9,45 kWp · cerca de 1.030 kWh/mês</span></figcaption></figure>
         </div>
+        <p class="nota-geracao">Geração mensal aproximada, pela média de produção da região.</p>
+        <p class="centro" style="margin-top:2rem;"><a href="https://www.instagram.com/noroeste_engenharia" target="_blank" rel="noopener" class="btn"><i class="fab fa-instagram"></i> Ver mais obras no Instagram</a></p>
     </section>
-    <!-- BATERIAS -->
+    <!-- BATERIAS: sistemas híbridos (pasta img/hibridos) -->
     <section id="backup" class="bg-claro">
-        <h2 class="section-title">Sistemas com Baterias e Backup</h2>
-        <div class="grid">
-            <div><blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/reel/DYHhXSHhg7c/" data-instgrm-version="14"></blockquote></div>
-            <div><blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/reel/DXwYhsKhlll/" data-instgrm-version="14"></blockquote></div>
+        <h2 class="section-title">Sistemas Híbridos com Bateria</h2>
+        <p class="intro-secao">Energia guardada na bateria para a sua casa ou empresa continuar funcionando quando falta luz da rede.</p>
+        <div class="galeria galeria-hibridos">
+            <figure><a href="/img/hibridos/hibrido-01.webp" target="_blank"><img src="/img/hibridos/hibrido-01.webp" alt="Sistema híbrido com bateria instalado pela Noroeste Engenharia" width="750" height="1000" loading="lazy"></a><figcaption><strong>Dois inversores híbridos com bateria</strong></figcaption></figure>
+            <figure><a href="/img/hibridos/hibrido-02.webp" target="_blank"><img src="/img/hibridos/hibrido-02.webp" alt="Sistema híbrido com bateria instalado pela Noroeste Engenharia" width="750" height="1000" loading="lazy"></a><figcaption><strong>Inversor híbrido com bateria</strong></figcaption></figure>
+            <figure><a href="/img/hibridos/hibrido-03.webp" target="_blank"><img src="/img/hibridos/hibrido-03.webp" alt="Sistema híbrido com bateria instalado pela Noroeste Engenharia" width="750" height="1000" loading="lazy"></a><figcaption><strong>Inversor híbrido com bateria</strong></figcaption></figure>
+            <figure><a href="/img/hibridos/hibrido-04.webp" target="_blank"><img src="/img/hibridos/hibrido-04.webp" alt="Sistema híbrido com bateria instalado pela Noroeste Engenharia" width="750" height="1000" loading="lazy"></a><figcaption><strong>Inversor híbrido com bateria</strong></figcaption></figure>
         </div>
+        <p class="centro" style="margin-top:2rem;"><a href="https://wa.me/5569999058171?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20quero%20saber%20sobre%20sistema%20com%20bateria." target="_blank" rel="noopener" class="btn"><i class="fab fa-whatsapp"></i> Quero um sistema com bateria</a></p>
     </section>
     <!-- BLOG: só as 3 matérias mais recentes. O blog completo (Soro) fica em /blog/ -->
     <section id="blog">
@@ -237,14 +312,31 @@
             <form id="leadForm" onsubmit="enviarParaWhatsApp(event)">
                 <input type="text" id="nome" placeholder="Nome completo" aria-label="Nome completo" autocomplete="name" required>
                 <input type="tel" id="telefone" placeholder="WhatsApp" aria-label="WhatsApp" autocomplete="tel" required>
-                <input type="number" id="consumo" placeholder="Consumo médio mensal (kWh)" aria-label="Consumo médio mensal em kWh" inputmode="numeric" required>
+                <input type="text" id="conta" placeholder="Valor médio da conta de luz (R$)" aria-label="Valor médio da conta de luz em reais" inputmode="decimal" required>
                 <button type="submit" class="btn btn-largo">ENVIAR SOLICITAÇÃO</button>
             </form>
         </div>
     </section>
     <footer>
-        <p>© 2026 Noroeste Engenharia - Energia Solar • Cacoal, RO</p>
-        <p>Instagram: <a href="https://www.instagram.com/noroeste_engenharia" target="_blank" rel="noopener">@noroeste_engenharia</a></p>
+        <div class="rodape">
+            <div>
+                <img src="/img/logo-noroeste.png" alt="Noroeste Engenharia" class="logo-rodape" width="133" height="44" loading="lazy">
+                <p>Projetos e instalações de energia solar em Cacoal e todo o estado de Rondônia, desde 2018.</p>
+            </div>
+            <div>
+                <h4>Contato</h4>
+                <p><i class="fab fa-whatsapp"></i> <a href="https://wa.me/5569999058171?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20quero%20um%20or%C3%A7amento%20de%20energia%20solar." target="_blank" rel="noopener">(69) 99905-8171</a></p>
+                <p><i class="far fa-envelope"></i> <a href="mailto:contato@noroesteengenharia.com.br">contato@noroesteengenharia.com.br</a></p>
+                <p><i class="fab fa-instagram"></i> <a href="https://www.instagram.com/noroeste_engenharia" target="_blank" rel="noopener">@noroeste_engenharia</a></p>
+                <p><i class="fas fa-location-dot"></i> Rua Rio Negro, 1414, Floresta, Cacoal/RO</p>
+            </div>
+            <div>
+                <h4>Atendimento</h4>
+                <p>Segunda a sexta: 8h às 18h</p>
+                <p>Sábado: 8h às 12h</p>
+            </div>
+        </div>
+        <p class="copy">© 2026 Noroeste Engenharia • CNPJ 30.017.906/0001-80</p>
     </footer>
     <a href="https://wa.me/5569999058171?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20quero%20um%20or%C3%A7amento%20de%20energia%20solar." target="_blank" rel="noopener" class="whatsapp-float" aria-label="Falar no WhatsApp">
         <i class="fab fa-whatsapp"></i>
@@ -275,12 +367,11 @@
                 .catch(function () { /* se falhar, fica só o botão VER BLOG */ });
         })();
     </script>
-    <script async src="//www.instagram.com/embed.js"></script>
     <script>
         function enviarParaWhatsApp(e) {
             e.preventDefault();
             const nome = document.getElementById('nome').value;
-            const msg = `Olá! Vim pelo site.\n\nNome: ${nome}\nTelefone: ${document.getElementById('telefone').value}\nConsumo: ${document.getElementById('consumo').value} kWh`;
+            const msg = `Olá! Vim pelo site.\n\nNome: ${nome}\nTelefone: ${document.getElementById('telefone').value}\nConta de luz: R$ ${document.getElementById('conta').value}`;
             window.open(`https://wa.me/5569999058171?text=${encodeURIComponent(msg)}`, '_blank');
             alert(`✅ Obrigado, ${nome.split(' ')[0]}!`);
             e.target.reset();
