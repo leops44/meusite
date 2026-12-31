@@ -162,7 +162,13 @@
         .galeria figure { margin: 0; border-radius: 12px; overflow: hidden; background: #f1f3f4; box-shadow: 0 4px 14px rgba(0,0,0,0.08); }
         .galeria img { width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; display: block; transition: transform .3s; }
         .galeria a:hover img { transform: scale(1.04); }
-        .galeria figcaption { padding: .6rem .8rem; font-size: .9rem; color: #444; }
+        .galeria figcaption { padding: .6rem .8rem; font-size: .85rem; color: #555; line-height: 1.4; }
+        .galeria figcaption strong { display: block; color: var(--dark); font-size: .92rem; }
+        .galeria .destaque { grid-column: span 2; grid-row: span 2; }
+        .galeria .destaque { display: flex; flex-direction: column; }
+        .galeria .destaque a { display: block; flex: 1; min-height: 0; }
+        .galeria .destaque img { height: 100%; aspect-ratio: auto; }
+        .nota-geracao { text-align: center; font-size: .82rem; color: #777; margin-top: 1rem; }
         /* Responsivo - Celular */
         @media (max-width: 1024px) { .galeria { grid-template-columns: repeat(3, 1fr); } }
         @media (max-width: 768px) {
@@ -174,7 +180,8 @@
             .hero { height: 85vh; margin-top: 60px; }
             .numeros ul { grid-template-columns: 1fr 1fr; }
             .galeria { grid-template-columns: 1fr 1fr; gap: .7rem; }
-            .galeria figcaption { font-size: .8rem; }
+            .galeria figcaption { font-size: .78rem; }
+            .galeria figcaption strong { font-size: .84rem; }
             .numeros strong { font-size: 1.6rem; }
             .rodape { grid-template-columns: 1fr; gap: 1.8rem; text-align: center; }
             .hero h1 { font-size: 2.55rem; }
@@ -239,19 +246,21 @@
     <section id="portfolio">
         <h2 class="section-title">Projetos Realizados</h2>
         <div class="galeria">
-            <figure><a href="/img/obras/obra-01.webp" target="_blank"><img src="/img/obras/obra-01.webp" alt="Energia solar instalada pela Noroeste Engenharia: aviário, área rural" width="1000" height="750" loading="lazy"></a><figcaption>Aviário, área rural</figcaption></figure>
-            <figure><a href="/img/obras/obra-02.webp" target="_blank"><img src="/img/obras/obra-02.webp" alt="Energia solar instalada pela Noroeste Engenharia: residência" width="1000" height="750" loading="lazy"></a><figcaption>Residência</figcaption></figure>
-            <figure><a href="/img/obras/obra-03.webp" target="_blank"><img src="/img/obras/obra-03.webp" alt="Energia solar instalada pela Noroeste Engenharia: prédio comercial" width="1000" height="750" loading="lazy"></a><figcaption>Prédio comercial</figcaption></figure>
-            <figure><a href="/img/obras/obra-04.webp" target="_blank"><img src="/img/obras/obra-04.webp" alt="Energia solar instalada pela Noroeste Engenharia: usina de solo, estrutura em concreto" width="1000" height="750" loading="lazy"></a><figcaption>Usina de solo, estrutura em concreto</figcaption></figure>
-            <figure><a href="/img/obras/obra-05.webp" target="_blank"><img src="/img/obras/obra-05.webp" alt="Energia solar instalada pela Noroeste Engenharia: residência" width="1000" height="750" loading="lazy"></a><figcaption>Residência</figcaption></figure>
-            <figure><a href="/img/obras/obra-06.webp" target="_blank"><img src="/img/obras/obra-06.webp" alt="Energia solar instalada pela Noroeste Engenharia: igreja" width="1000" height="750" loading="lazy"></a><figcaption>Igreja</figcaption></figure>
-            <figure><a href="/img/obras/obra-07.webp" target="_blank"><img src="/img/obras/obra-07.webp" alt="Energia solar instalada pela Noroeste Engenharia: residência, telhado cerâmico" width="1000" height="750" loading="lazy"></a><figcaption>Residência, telhado cerâmico</figcaption></figure>
-            <figure><a href="/img/obras/obra-08.webp" target="_blank"><img src="/img/obras/obra-08.webp" alt="Energia solar instalada pela Noroeste Engenharia: usina de solo em fazenda" width="1000" height="750" loading="lazy"></a><figcaption>Usina de solo em fazenda</figcaption></figure>
-            <figure><a href="/img/obras/obra-09.webp" target="_blank"><img src="/img/obras/obra-09.webp" alt="Energia solar instalada pela Noroeste Engenharia: galpão, telhado metálico" width="1000" height="750" loading="lazy"></a><figcaption>Galpão, telhado metálico</figcaption></figure>
-            <figure><a href="/img/obras/obra-10.webp" target="_blank"><img src="/img/obras/obra-10.webp" alt="Energia solar instalada pela Noroeste Engenharia: comercial, telhado de fibrocimento" width="1000" height="750" loading="lazy"></a><figcaption>Comercial, telhado de fibrocimento</figcaption></figure>
-            <figure><a href="/img/obras/obra-11.webp" target="_blank"><img src="/img/obras/obra-11.webp" alt="Energia solar instalada pela Noroeste Engenharia: residência, telhado metálico" width="1000" height="750" loading="lazy"></a><figcaption>Residência, telhado metálico</figcaption></figure>
-            <figure><a href="/img/obras/obra-12.webp" target="_blank"><img src="/img/obras/obra-12.webp" alt="Energia solar instalada pela Noroeste Engenharia: galpão, telhado metálico" width="1000" height="750" loading="lazy"></a><figcaption>Galpão, telhado metálico</figcaption></figure>
+            <figure class="destaque"><a href="/img/obras/obra-01.webp" target="_blank"><img src="/img/obras/obra-01.webp" alt="Energia solar instalada pela Noroeste Engenharia: Aviário, Cacoal/RO, 122 kWp" width="1000" height="750" loading="lazy"></a><figcaption><strong>Aviário · Cacoal/RO</strong><span>122 kWp · cerca de 13.300 kWh/mês</span></figcaption></figure>
+            <figure><a href="/img/obras/obra-02.webp" target="_blank"><img src="/img/obras/obra-02.webp" alt="Energia solar instalada pela Noroeste Engenharia: Pousada com baterias, Pimenteiras do Oeste/RO, 56,7 kWp" width="1000" height="750" loading="lazy"></a><figcaption><strong>Pousada com baterias · Pimenteiras do Oeste/RO</strong><span>Sistema híbrido · 56,7 kWp · cerca de 6.180 kWh/mês</span></figcaption></figure>
+            <figure><a href="/img/obras/obra-03.webp" target="_blank"><img src="/img/obras/obra-03.webp" alt="Energia solar instalada pela Noroeste Engenharia: Paróquia N. Sra. das Graças, Porto Velho/RO, 60 kWp" width="1000" height="750" loading="lazy"></a><figcaption><strong>Paróquia N. Sra. das Graças · Porto Velho/RO</strong><span>60 kWp · cerca de 6.540 kWh/mês</span></figcaption></figure>
+            <figure><a href="/img/obras/obra-04.webp" target="_blank"><img src="/img/obras/obra-04.webp" alt="Energia solar instalada pela Noroeste Engenharia: Comercial, Cacoal/RO, 37,2 kWp" width="1000" height="750" loading="lazy"></a><figcaption><strong>Comercial · Cacoal/RO</strong><span>37,2 kWp · cerca de 4.050 kWh/mês</span></figcaption></figure>
+            <figure><a href="/img/obras/obra-05.webp" target="_blank"><img src="/img/obras/obra-05.webp" alt="Energia solar instalada pela Noroeste Engenharia: Rural, no solo, Rolim de Moura/RO, 49,6 kWp" width="1000" height="750" loading="lazy"></a><figcaption><strong>Rural, no solo · Rolim de Moura/RO</strong><span>49,6 kWp · cerca de 5.410 kWh/mês</span></figcaption></figure>
+            <figure><a href="/img/obras/obra-06.webp" target="_blank"><img src="/img/obras/obra-06.webp" alt="Energia solar instalada pela Noroeste Engenharia: Residencial, Cacoal/RO, 14,26 kWp" width="1000" height="750" loading="lazy"></a><figcaption><strong>Residencial · Cacoal/RO</strong><span>14,26 kWp · cerca de 1.550 kWh/mês</span></figcaption></figure>
+            <figure><a href="/img/obras/obra-07.webp" target="_blank"><img src="/img/obras/obra-07.webp" alt="Energia solar instalada pela Noroeste Engenharia: Rural, no solo, Cacoal/RO, 24 kWp" width="1000" height="750" loading="lazy"></a><figcaption><strong>Rural, no solo · Cacoal/RO</strong><span>24 kWp · cerca de 2.620 kWh/mês</span></figcaption></figure>
+            <figure><a href="/img/obras/obra-08.webp" target="_blank"><img src="/img/obras/obra-08.webp" alt="Energia solar instalada pela Noroeste Engenharia: Residencial, Cacoal/RO, 11,16 kWp" width="1000" height="750" loading="lazy"></a><figcaption><strong>Residencial · Cacoal/RO</strong><span>11,16 kWp · cerca de 1.220 kWh/mês</span></figcaption></figure>
+            <figure><a href="/img/obras/obra-09.webp" target="_blank"><img src="/img/obras/obra-09.webp" alt="Energia solar instalada pela Noroeste Engenharia: Rural, no solo, Ministro Andreazza/RO, 16 kWp" width="1000" height="750" loading="lazy"></a><figcaption><strong>Rural, no solo · Ministro Andreazza/RO</strong><span>16 kWp · cerca de 1.740 kWh/mês</span></figcaption></figure>
+            <figure><a href="/img/obras/obra-10.webp" target="_blank"><img src="/img/obras/obra-10.webp" alt="Energia solar instalada pela Noroeste Engenharia: Residencial, Pimenta Bueno/RO, 14,88 kWp" width="1000" height="750" loading="lazy"></a><figcaption><strong>Residencial · Pimenta Bueno/RO</strong><span>14,88 kWp · cerca de 1.620 kWh/mês</span></figcaption></figure>
+            <figure><a href="/img/obras/obra-11.webp" target="_blank"><img src="/img/obras/obra-11.webp" alt="Energia solar instalada pela Noroeste Engenharia: Residencial, Cacoal/RO, 11,16 kWp" width="1000" height="750" loading="lazy"></a><figcaption><strong>Residencial · Cacoal/RO</strong><span>11,16 kWp · cerca de 1.220 kWh/mês</span></figcaption></figure>
+            <figure><a href="/img/obras/obra-12.webp" target="_blank"><img src="/img/obras/obra-12.webp" alt="Energia solar instalada pela Noroeste Engenharia: Residencial, Rolim de Moura/RO, 14,26 kWp" width="1000" height="750" loading="lazy"></a><figcaption><strong>Residencial · Rolim de Moura/RO</strong><span>14,26 kWp · cerca de 1.550 kWh/mês</span></figcaption></figure>
+            <figure><a href="/img/obras/obra-13.webp" target="_blank"><img src="/img/obras/obra-13.webp" alt="Energia solar instalada pela Noroeste Engenharia: Residencial, Cacoal/RO, 9,45 kWp" width="1000" height="750" loading="lazy"></a><figcaption><strong>Residencial · Cacoal/RO</strong><span>9,45 kWp · cerca de 1.030 kWh/mês</span></figcaption></figure>
         </div>
+        <p class="nota-geracao">Geração mensal aproximada, pela média de produção da região.</p>
         <p class="centro" style="margin-top:2rem;"><a href="https://www.instagram.com/noroeste_engenharia" target="_blank" rel="noopener" class="btn"><i class="fab fa-instagram"></i> Ver mais obras no Instagram</a></p>
     </section>
     <!-- BATERIAS -->
