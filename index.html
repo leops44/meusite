@@ -19,7 +19,7 @@
     <meta property="og:title" content="Energia Solar em Cacoal RO | Noroeste Engenharia">
     <meta property="og:description" content="Projeto, instalação e homologação de energia solar em Cacoal e Rondônia desde 2018. Peça seu orçamento pelo WhatsApp.">
     <meta property="og:url" content="https://noroesteengenharia.com.br/">
-    <meta property="og:image" content="https://i.ibb.co/0RDnh9Jw/dji-fly-20260110-063154-44-1768041503995-photo-optimized.jpg">
+    <meta property="og:image" content="https://noroesteengenharia.com.br/img/capa.webp">
     <link rel="icon" type="image/png" href="/img/logo-noroeste.png">
     <script type="application/ld+json">
     {
@@ -48,6 +48,9 @@
         "sameAs": ["https://www.instagram.com/noroeste_engenharia"]
     }
     </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:wght@600;700&family=Barlow:wght@400;500;600&display=swap">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
     <style>
         :root {
@@ -56,7 +59,8 @@
             --dark: #111111;
         }
         * { margin: 0; padding: 0; box-sizing: border-box; }
-        body { font-family: 'Segoe UI', system-ui, sans-serif; line-height: 1.7; color: #333; }
+        body { font-family: 'Barlow', 'Segoe UI', system-ui, sans-serif; line-height: 1.65; color: #333; font-size: 17px; }
+        h1, h2, h3, .section-title, .numeros strong, .btn { font-family: 'Barlow Semi Condensed', 'Barlow', sans-serif; }
         header {
             background: #f8f9fa;
             box-shadow: 0 2px 10px rgba(0,0,0,0.1);
@@ -84,9 +88,9 @@
         .nav-links a:hover { color: var(--primary); }
         .menu-btn { display: none; background: none; border: none; font-size: 1.6rem; color: var(--dark); cursor: pointer; padding: 4px 8px; }
         .hero {
-            height: 100vh;
-            background: linear-gradient(rgba(0,0,0,0.65), rgba(0,0,0,0.65)), url('https://i.ibb.co/0RDnh9Jw/dji-fly-20260110-063154-44-1768041503995-photo-optimized.jpg') center/cover no-repeat;
-            display: flex; align-items: center; justify-content: center; text-align: center; color: white;
+            min-height: 88vh;
+            background: linear-gradient(90deg, rgba(10,20,22,0.85) 0%, rgba(10,20,22,0.55) 60%, rgba(10,20,22,0.35) 100%), url('/img/capa.webp') center/cover no-repeat;
+            display: flex; align-items: center; justify-content: flex-start; text-align: left; color: white; max-width: none; padding-left: max(5%, calc((100% - 1240px) / 2));
             margin-top: 66px;
         }
        
@@ -121,9 +125,18 @@
         .numeros strong { display: block; font-size: 2rem; color: var(--accent); line-height: 1.2; }
         .numeros span { font-size: .95rem; color: #ddd; }
 
-        .hero h1 { font-size: 4rem; line-height: 1.15; }
-        .hero h2 { font-size: 2.4rem; margin-top: 10px; }
-        .hero p { font-size: 1.4rem; margin: 25px 0; }
+        .hero .conteudo { max-width: 640px; }
+        .hero .selo { display: inline-block; background: rgba(6,184,183,0.18); border: 1px solid var(--accent); color: #c9fbfa; padding: 4px 14px; border-radius: 50px; font-size: .95rem; margin-bottom: 1rem; }
+        .hero h1 { font-size: 3.4rem; line-height: 1.05; }
+        .hero p { font-size: 1.25rem; margin: 1.2rem 0 2rem; color: #e8eeee; }
+        .hero .botoes { display: flex; gap: 12px; flex-wrap: wrap; }
+        .btn-whats { background: #25D366; }
+        .btn-contorno { background: transparent; border: 2px solid white; }
+        .passos { list-style: none; display: grid; grid-template-columns: repeat(4, 1fr); gap: 1rem; margin-top: 3rem; }
+        .passos li { background: #f4f7f7; border-radius: 12px; padding: 1.2rem; }
+        .passos i { color: var(--primary); font-size: 1.5rem; margin-bottom: .5rem; display: block; }
+        .passos strong { display: block; color: var(--dark); font-size: 1.05rem; }
+        .passos span { font-size: .95rem; color: #555; }
         .duas-colunas { display: grid; grid-template-columns: 1fr 1fr; gap: 4rem; align-items: center; }
         .sobre-texto { text-align: justify; font-size: 1.08rem; }
         .sobre-texto p { margin-bottom: 1rem; }
@@ -172,15 +185,17 @@
             .nav-links { display: none; position: absolute; top: 100%; left: 0; right: 0; flex-direction: column; gap: 0; background: #f8f9fa; box-shadow: 0 8px 14px rgba(0,0,0,0.1); font-size: 1.05rem; }
             .nav-links.aberto { display: flex; }
             .nav-links li a { display: block; padding: 14px 6%; border-top: 1px solid #e5e5e5; }
-            .hero { height: 85vh; margin-top: 60px; }
+            .hero { min-height: 80vh; margin-top: 60px; padding-left: 6%; }
             .numeros ul { grid-template-columns: 1fr 1fr; }
             .galeria { grid-template-columns: 1fr 1fr; gap: .7rem; }
             .galeria figcaption { font-size: .78rem; }
             .galeria figcaption strong { font-size: .84rem; }
             .numeros strong { font-size: 1.6rem; }
             .rodape { grid-template-columns: 1fr; gap: 1.8rem; text-align: center; }
-            .hero h1 { font-size: 2.55rem; }
-            .hero h2 { font-size: 1.9rem; }
+            .hero h1 { font-size: 2.3rem; }
+            .hero p { font-size: 1.08rem; }
+            .hero .btn { padding: 14px 24px; }
+            .passos { grid-template-columns: 1fr 1fr; }
             section { padding: 65px 6%; }
             .section-title { font-size: 2.1rem; }
             .duas-colunas { grid-template-columns: 1fr; gap: 2rem; }
@@ -206,11 +221,14 @@
     </header>
     <!-- HERO -->
     <section id="home" class="hero">
-        <div>
-            <h1>NOROESTE ENGENHARIA</h1>
-            <h2>ENERGIA SOLAR</h2>
-            <p>Mais de 600 usinas projetadas e instaladas em Cacoal e região</p>
-            <a href="#contato" class="btn">SOLICITAR ORÇAMENTO</a>
+        <div class="conteudo">
+            <span class="selo">Noroeste Engenharia · desde 2018</span>
+            <h1>Energia solar em Cacoal e em toda Rondônia</h1>
+            <p>Projeto, instalação, homologação na concessionária e pós-venda. Mais de 600 usinas projetadas e instaladas.</p>
+            <div class="botoes">
+                <a href="https://wa.me/5569999058171?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20quero%20um%20or%C3%A7amento%20de%20energia%20solar." target="_blank" rel="noopener" class="btn btn-whats"><i class="fab fa-whatsapp"></i> Pedir orçamento no WhatsApp</a>
+                <a href="#portfolio" class="btn btn-contorno">Ver obras</a>
+            </div>
         </div>
     </section>
     <!-- NÚMEROS -->
@@ -227,7 +245,7 @@
         <h2 class="section-title">Sobre a Noroeste Engenharia</h2>
         <div class="duas-colunas">
             <div>
-                <img src="https://i.ibb.co/twFd42CF/2025-12-22-13-18-49-478.png" alt="Equipe da Noroeste Engenharia em obra de energia solar" class="sobre-img" loading="lazy">
+                <img src="/img/sobre.webp" alt="Usina solar em telhado cerâmico instalada pela Noroeste Engenharia" class="sobre-img" width="1000" height="750" loading="lazy">
             </div>
             <div class="sobre-texto">
                 <p>Atuando desde <strong>2018</strong>, a Noroeste Engenharia é referência em projetos e instalações de energia solar fotovoltaica em Cacoal e todo o estado de Rondônia.</p>
@@ -236,6 +254,12 @@
                 <p>Trabalhamos com os melhores equipamentos do mercado e oferecemos soluções completas: sistemas On-Grid, Off-Grid e Híbridos com baterias de armazenamento.</p>
             </div>
         </div>
+        <ul class="passos">
+            <li><i class="fas fa-ruler-combined"></i><strong>1. Projeto</strong><span>Sistema dimensionado para o seu consumo e o seu telhado.</span></li>
+            <li><i class="fas fa-solar-panel"></i><strong>2. Instalação</strong><span>Instalação profissional, com acabamento caprichado.</span></li>
+            <li><i class="fas fa-file-signature"></i><strong>3. Homologação</strong><span>Cuidamos do pedido de conexão com a concessionária.</span></li>
+            <li><i class="fas fa-headset"></i><strong>4. Pós-venda</strong><span>Suporte contínuo depois que o sistema começa a gerar.</span></li>
+        </ul>
     </section>
     <!-- PORTFÓLIO: fotos de obras (pasta img/obras) -->
     <section id="portfolio">
