@@ -13,14 +13,14 @@
         })();
     </script>
     <title>Energia Solar em Cacoal RO | Noroeste Engenharia</title>
-    <meta name="description" content="Projeto, instalação e homologação de energia solar em Cacoal e Rondônia desde 2018. Mais de 400 usinas instaladas. Peça seu orçamento pelo WhatsApp.">
+    <meta name="description" content="Projeto, instalação e homologação de energia solar em Cacoal e Rondônia desde 2018. Mais de 600 usinas projetadas e instaladas. Peça seu orçamento pelo WhatsApp.">
     <link rel="canonical" href="https://noroesteengenharia.com.br/">
     <meta property="og:type" content="website">
     <meta property="og:title" content="Energia Solar em Cacoal RO | Noroeste Engenharia">
     <meta property="og:description" content="Projeto, instalação e homologação de energia solar em Cacoal e Rondônia desde 2018. Peça seu orçamento pelo WhatsApp.">
     <meta property="og:url" content="https://noroesteengenharia.com.br/">
     <meta property="og:image" content="https://i.ibb.co/0RDnh9Jw/dji-fly-20260110-063154-44-1768041503995-photo-optimized.jpg">
-    <link rel="icon" href="https://i.ibb.co/sJdSDBTY/IMG-9056.png">
+    <link rel="icon" type="image/png" href="/img/logo-noroeste.png">
     <script type="application/ld+json">
     {
         "@context": "https://schema.org",
@@ -28,7 +28,14 @@
         "name": "Noroeste Engenharia",
         "description": "Projetos e instalações de energia solar fotovoltaica em Cacoal e Rondônia.",
         "url": "https://noroesteengenharia.com.br/",
-        "image": "https://i.ibb.co/sJdSDBTY/IMG-9056.png",
+        "image": "https://noroesteengenharia.com.br/img/logo-noroeste.png",
+        "logo": "https://noroesteengenharia.com.br/img/logo-noroeste.png",
+        "email": "contato@noroesteengenharia.com.br",
+        "taxID": "30.017.906/0001-80",
+        "openingHoursSpecification": [
+            { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"], "opens": "08:00", "closes": "18:00" },
+            { "@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": "08:00", "closes": "12:00" }
+        ],
         "telephone": "+55 69 99905-8171",
         "address": {
             "@type": "PostalAddress",
@@ -44,8 +51,9 @@
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
     <style>
         :root {
-            --primary: #2C3E50;
-            --dark: #1A1A1A;
+            --primary: #067a7a;   /* verde-azulado do logo, escurecido para leitura */
+            --accent: #06b8b7;    /* verde-azulado do logo */
+            --dark: #111111;
         }
         * { margin: 0; padding: 0; box-sizing: border-box; }
         body { font-family: 'Segoe UI', system-ui, sans-serif; line-height: 1.7; color: #333; }
@@ -60,31 +68,26 @@
        
         nav {
             display: flex;
-            flex-direction: column;
             align-items: center;
-            padding: 0.6rem 5% 0.5rem;
+            justify-content: space-between;
+            padding: 0.7rem 5%;
             max-width: 1400px;
             margin: 0 auto;
         }
-       
-        .logo img {
-            height: 72px;
-            width: auto;
-            margin-bottom: 4px;
-        }
+        .logo img { height: 46px; width: auto; display: block; }
         .nav-links {
             display: flex;
-            gap: 0.9rem;
+            gap: 1.6rem;
             list-style: none;
-            flex-wrap: wrap;
-            justify-content: center;
-            font-size: 0.86rem;
+            font-size: 0.95rem;
         }
+        .nav-links a:hover { color: var(--primary); }
+        .menu-btn { display: none; background: none; border: none; font-size: 1.6rem; color: var(--dark); cursor: pointer; padding: 4px 8px; }
         .hero {
             height: 100vh;
             background: linear-gradient(rgba(0,0,0,0.65), rgba(0,0,0,0.65)), url('https://i.ibb.co/0RDnh9Jw/dji-fly-20260110-063154-44-1768041503995-photo-optimized.jpg') center/cover no-repeat;
             display: flex; align-items: center; justify-content: center; text-align: center; color: white;
-            margin-top: 115px;
+            margin-top: 66px;
         }
        
         section { padding: 90px 5%; max-width: 1400px; margin: 0 auto; }
@@ -111,6 +114,7 @@
             z-index: 9999; text-decoration: none;
         }
         .btn {
+            display: inline-block;
             padding: 16px 40px;
             background: var(--primary);
             color: white;
@@ -119,6 +123,10 @@
             font-weight: 600;
         }
         nav a { color: #1A1A1A; font-weight: 500; text-decoration: none; }
+        .numeros { background: var(--dark); color: white; max-width: none; padding: 34px 5%; }
+        .numeros ul { list-style: none; display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.5rem; max-width: 1200px; margin: 0 auto; text-align: center; }
+        .numeros strong { display: block; font-size: 2rem; color: var(--accent); line-height: 1.2; }
+        .numeros span { font-size: .95rem; color: #ddd; }
 
         .hero h1 { font-size: 4rem; line-height: 1.15; }
         .hero h2 { font-size: 2.4rem; margin-top: 10px; }
@@ -128,7 +136,7 @@
         .sobre-texto p { margin-bottom: 1rem; }
         .sobre-img { width: 100%; height: auto; border-radius: 16px; }
         .bg-claro { background: #f8f9fa; }
-        .contato { background: linear-gradient(135deg, var(--primary), #1A1A1A); color: white; }
+        .contato { background: linear-gradient(135deg, var(--primary), #111111); color: white; max-width: none; }
         .contato .section-title { color: white; }
         .contato .duas-colunas { max-width: 1200px; margin: auto; align-items: start; }
         .contato input { width: 100%; padding: 15px; margin-bottom: 12px; border-radius: 10px; border: none; font-size: 1rem; }
@@ -141,18 +149,30 @@
         .blog-card h3 { font-size: 1.1rem; line-height: 1.35; color: var(--dark); margin-bottom: .4rem; }
         .blog-card small { color: #777; }
         .centro { text-align: center; }
-        footer { text-align: center; padding: 2rem 5%; background: #1A1A1A; color: #ccc; font-size: .95rem; }
-        footer a { color: #fff; }
+        footer { background: #111111; color: #ccc; font-size: .95rem; padding: 50px 5% 25px; }
+        .rodape { display: grid; grid-template-columns: 1.2fr 1fr 1fr; gap: 2.5rem; max-width: 1200px; margin: 0 auto 2rem; }
+        .rodape h4 { color: white; margin-bottom: .7rem; font-size: 1rem; }
+        .rodape p { margin-bottom: .35rem; }
+        .rodape .logo-rodape { height: 44px; width: auto; background: white; padding: 6px 10px; border-radius: 8px; margin-bottom: .8rem; }
+        footer a { color: #fff; text-decoration: none; }
+        footer a:hover { color: var(--accent); }
+        .copy { text-align: center; border-top: 1px solid #333; padding-top: 1.2rem; font-size: .85rem; color: #999; }
 
         /* Responsivo - Celular */
         @media (max-width: 768px) {
-            .logo img { height: 68px; margin-bottom: 4px; }
-            .hero { height: 85vh; margin-top: 108px; }
+            .logo img { height: 40px; }
+            .menu-btn { display: block; }
+            .nav-links { display: none; position: absolute; top: 100%; left: 0; right: 0; flex-direction: column; gap: 0; background: #f8f9fa; box-shadow: 0 8px 14px rgba(0,0,0,0.1); font-size: 1.05rem; }
+            .nav-links.aberto { display: flex; }
+            .nav-links li a { display: block; padding: 14px 6%; border-top: 1px solid #e5e5e5; }
+            .hero { height: 85vh; margin-top: 60px; }
+            .numeros ul { grid-template-columns: 1fr 1fr; }
+            .numeros strong { font-size: 1.6rem; }
+            .rodape { grid-template-columns: 1fr; gap: 1.8rem; text-align: center; }
             .hero h1 { font-size: 2.55rem; }
             .hero h2 { font-size: 1.9rem; }
             section { padding: 65px 6%; }
             .section-title { font-size: 2.1rem; }
-            .nav-links { gap: 0.85rem; font-size: 0.86rem; }
             .duas-colunas { grid-template-columns: 1fr; gap: 2rem; }
             .sobre-texto { text-align: left; }
         }
@@ -162,10 +182,9 @@
     <!-- HEADER -->
     <header>
         <nav>
-            <div class="logo">
-                <img src="https://i.ibb.co/sJdSDBTY/IMG-9056.png" alt="Noroeste Engenharia">
-            </div>
-            <ul class="nav-links">
+            <a href="/" class="logo"><img src="/img/logo-noroeste.png" alt="Noroeste Engenharia" width="139" height="46"></a>
+            <button class="menu-btn" aria-label="Abrir menu" aria-expanded="false" onclick="var m=document.querySelector('.nav-links');var a=m.classList.toggle('aberto');this.setAttribute('aria-expanded',a);"><i class="fas fa-bars"></i></button>
+            <ul class="nav-links" onclick="this.classList.remove('aberto')">
                 <li><a href="#home">Início</a></li>
                 <li><a href="#sobre">Sobre</a></li>
                 <li><a href="#portfolio">Portfólio</a></li>
@@ -180,9 +199,18 @@
         <div>
             <h1>NOROESTE ENGENHARIA</h1>
             <h2>ENERGIA SOLAR</h2>
-            <p>Mais de 400 usinas instaladas em Cacoal e região</p>
+            <p>Mais de 600 usinas projetadas e instaladas em Cacoal e região</p>
             <a href="#contato" class="btn">SOLICITAR ORÇAMENTO</a>
         </div>
+    </section>
+    <!-- NÚMEROS -->
+    <section class="numeros" aria-label="A Noroeste em números">
+        <ul>
+            <li><strong>+600</strong><span>usinas projetadas e instaladas</span></li>
+            <li><strong>Desde 2018</strong><span>no mercado solar</span></li>
+            <li><strong>Pós-venda</strong><span>suporte contínuo ao cliente</span></li>
+            <li><strong>Rondônia</strong><span>Cacoal e todo o estado</span></li>
+        </ul>
     </section>
     <!-- SOBRE -->
     <section id="sobre">
@@ -193,7 +221,7 @@
             </div>
             <div class="sobre-texto">
                 <p>Atuando desde <strong>2018</strong>, a Noroeste Engenharia é referência em projetos e instalações de energia solar fotovoltaica em Cacoal e todo o estado de Rondônia.</p>
-                <p>Já são <strong>mais de 400 usinas instaladas</strong> com excelência técnica e compromisso de longo prazo com nossos clientes.</p>
+                <p>Já são <strong>mais de 600 usinas projetadas e instaladas</strong> com excelência técnica e compromisso de longo prazo com nossos clientes.</p>
                 <p>Nosso maior diferencial é o acompanhamento completo: desde o dimensionamento técnico, instalação profissional, homologação na concessionária e, principalmente, o excelente <strong>pós-venda</strong>, oferecendo suporte contínuo ao cliente.</p>
                 <p>Trabalhamos com os melhores equipamentos do mercado e oferecemos soluções completas: sistemas On-Grid, Off-Grid e Híbridos com baterias de armazenamento.</p>
             </div>
@@ -237,14 +265,31 @@
             <form id="leadForm" onsubmit="enviarParaWhatsApp(event)">
                 <input type="text" id="nome" placeholder="Nome completo" aria-label="Nome completo" autocomplete="name" required>
                 <input type="tel" id="telefone" placeholder="WhatsApp" aria-label="WhatsApp" autocomplete="tel" required>
-                <input type="number" id="consumo" placeholder="Consumo médio mensal (kWh)" aria-label="Consumo médio mensal em kWh" inputmode="numeric" required>
+                <input type="text" id="conta" placeholder="Valor médio da conta de luz (R$)" aria-label="Valor médio da conta de luz em reais" inputmode="decimal" required>
                 <button type="submit" class="btn btn-largo">ENVIAR SOLICITAÇÃO</button>
             </form>
         </div>
     </section>
     <footer>
-        <p>© 2026 Noroeste Engenharia - Energia Solar • Cacoal, RO</p>
-        <p>Instagram: <a href="https://www.instagram.com/noroeste_engenharia" target="_blank" rel="noopener">@noroeste_engenharia</a></p>
+        <div class="rodape">
+            <div>
+                <img src="/img/logo-noroeste.png" alt="Noroeste Engenharia" class="logo-rodape" width="133" height="44" loading="lazy">
+                <p>Projetos e instalações de energia solar em Cacoal e todo o estado de Rondônia, desde 2018.</p>
+            </div>
+            <div>
+                <h4>Contato</h4>
+                <p><i class="fab fa-whatsapp"></i> <a href="https://wa.me/5569999058171?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20quero%20um%20or%C3%A7amento%20de%20energia%20solar." target="_blank" rel="noopener">(69) 99905-8171</a></p>
+                <p><i class="far fa-envelope"></i> <a href="mailto:contato@noroesteengenharia.com.br">contato@noroesteengenharia.com.br</a></p>
+                <p><i class="fab fa-instagram"></i> <a href="https://www.instagram.com/noroeste_engenharia" target="_blank" rel="noopener">@noroeste_engenharia</a></p>
+                <p><i class="fas fa-location-dot"></i> Rua Rio Negro, 1414, Floresta, Cacoal/RO</p>
+            </div>
+            <div>
+                <h4>Atendimento</h4>
+                <p>Segunda a sexta: 8h às 18h</p>
+                <p>Sábado: 8h às 12h</p>
+            </div>
+        </div>
+        <p class="copy">© 2026 Noroeste Engenharia • CNPJ 30.017.906/0001-80</p>
     </footer>
     <a href="https://wa.me/5569999058171?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20quero%20um%20or%C3%A7amento%20de%20energia%20solar." target="_blank" rel="noopener" class="whatsapp-float" aria-label="Falar no WhatsApp">
         <i class="fab fa-whatsapp"></i>
@@ -280,7 +325,7 @@
         function enviarParaWhatsApp(e) {
             e.preventDefault();
             const nome = document.getElementById('nome').value;
-            const msg = `Olá! Vim pelo site.\n\nNome: ${nome}\nTelefone: ${document.getElementById('telefone').value}\nConsumo: ${document.getElementById('consumo').value} kWh`;
+            const msg = `Olá! Vim pelo site.\n\nNome: ${nome}\nTelefone: ${document.getElementById('telefone').value}\nConta de luz: R$ ${document.getElementById('conta').value}`;
             window.open(`https://wa.me/5569999058171?text=${encodeURIComponent(msg)}`, '_blank');
             alert(`✅ Obrigado, ${nome.split(' ')[0]}!`);
             e.target.reset();

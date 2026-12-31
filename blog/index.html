@@ -5,29 +5,42 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Blog de Energia Solar | Noroeste Engenharia - Cacoal RO</title>
     <meta name="description" content="Dicas e notícias sobre energia solar, baterias e economia na conta de luz em Cacoal e Rondônia, pela Noroeste Engenharia.">
-    <link rel="icon" href="https://i.ibb.co/sJdSDBTY/IMG-9056.png">
+    <link rel="icon" type="image/png" href="/img/logo-noroeste.png">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
     <style>
-        :root { --primary: #2C3E50; --dark: #1A1A1A; }
+        :root { --primary: #067a7a; --accent: #06b8b7; --dark: #111111; }
         * { margin: 0; padding: 0; box-sizing: border-box; }
         body { font-family: 'Segoe UI', system-ui, sans-serif; line-height: 1.7; color: #333; }
         header { background: #f8f9fa; box-shadow: 0 2px 10px rgba(0,0,0,0.1); position: fixed; width: 100%; z-index: 1000; top: 0; }
-        nav { display: flex; flex-direction: column; align-items: center; padding: 0.6rem 5% 0.5rem; max-width: 1400px; margin: 0 auto; }
-        .logo img { height: 72px; width: auto; margin-bottom: 4px; }
-        .nav-links { display: flex; gap: 0.9rem; list-style: none; flex-wrap: wrap; justify-content: center; font-size: 0.86rem; }
+        nav { display: flex; align-items: center; justify-content: space-between; padding: 0.7rem 5%; max-width: 1400px; margin: 0 auto; }
+        .logo img { height: 46px; width: auto; display: block; }
+        .nav-links { display: flex; gap: 1.6rem; list-style: none; font-size: 0.95rem; }
+        .nav-links a:hover { color: var(--primary); }
+        .menu-btn { display: none; background: none; border: none; font-size: 1.6rem; color: var(--dark); cursor: pointer; padding: 4px 8px; }
         nav a { color: #1A1A1A; font-weight: 500; text-decoration: none; }
-        main { padding: 150px 5% 70px; max-width: 1200px; margin: 0 auto; }
+        main { padding: 110px 5% 70px; max-width: 1200px; margin: 0 auto; }
         .section-title { text-align: center; font-size: 2.6rem; margin-bottom: 2.5rem; color: var(--dark); }
         .section-title::after { content: ''; width: 80px; height: 5px; background: var(--primary); display: block; margin: 15px auto; border-radius: 3px; }
         .cta { text-align: center; background: linear-gradient(135deg, var(--primary), #1A1A1A); color: white; padding: 50px 5%; }
         .cta h2 { margin-bottom: 1.2rem; }
         .btn { display: inline-block; padding: 16px 40px; background: white; color: var(--primary); border-radius: 50px; text-decoration: none; font-weight: 600; }
-        footer { text-align: center; padding: 2rem 5%; background: #1A1A1A; color: #ccc; font-size: .95rem; }
-        footer a { color: #fff; }
+        footer { background: #111111; color: #ccc; font-size: .95rem; padding: 50px 5% 25px; }
+        .rodape { display: grid; grid-template-columns: 1.2fr 1fr 1fr; gap: 2.5rem; max-width: 1200px; margin: 0 auto 2rem; }
+        .rodape h4 { color: white; margin-bottom: .7rem; font-size: 1rem; }
+        .rodape p { margin-bottom: .35rem; }
+        .rodape .logo-rodape { height: 44px; width: auto; background: white; padding: 6px 10px; border-radius: 8px; margin-bottom: .8rem; }
+        footer a { color: #fff; text-decoration: none; }
+        footer a:hover { color: var(--accent); }
+        .copy { text-align: center; border-top: 1px solid #333; padding-top: 1.2rem; font-size: .85rem; color: #999; }
         .whatsapp-float { position: fixed; bottom: 25px; right: 25px; background: #25D366; color: white; width: 65px; height: 65px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 2rem; box-shadow: 0 8px 20px rgba(0,0,0,0.25); z-index: 9999; text-decoration: none; }
         @media (max-width: 768px) {
-            .logo img { height: 68px; }
-            main { padding: 140px 6% 50px; }
+            .logo img { height: 40px; }
+            .menu-btn { display: block; }
+            .nav-links { display: none; position: absolute; top: 100%; left: 0; right: 0; flex-direction: column; gap: 0; background: #f8f9fa; box-shadow: 0 8px 14px rgba(0,0,0,0.1); font-size: 1.05rem; }
+            .nav-links.aberto { display: flex; }
+            .nav-links li a { display: block; padding: 14px 6%; border-top: 1px solid #e5e5e5; }
+            main { padding: 95px 6% 50px; }
+            .rodape { grid-template-columns: 1fr; gap: 1.8rem; text-align: center; }
             .section-title { font-size: 2.1rem; }
         }
     </style>
@@ -35,10 +48,9 @@
 <body>
     <header>
         <nav>
-            <div class="logo">
-                <a href="/"><img src="https://i.ibb.co/sJdSDBTY/IMG-9056.png" alt="Noroeste Engenharia"></a>
-            </div>
-            <ul class="nav-links">
+            <a href="/" class="logo"><img src="/img/logo-noroeste.png" alt="Noroeste Engenharia" width="139" height="46"></a>
+            <button class="menu-btn" aria-label="Abrir menu" aria-expanded="false" onclick="var m=document.querySelector('.nav-links');var a=m.classList.toggle('aberto');this.setAttribute('aria-expanded',a);"><i class="fas fa-bars"></i></button>
+            <ul class="nav-links" onclick="this.classList.remove('aberto')">
                 <li><a href="/">Início</a></li>
                 <li><a href="/#sobre">Sobre</a></li>
                 <li><a href="/#portfolio">Portfólio</a></li>
@@ -58,8 +70,25 @@
         <a href="https://wa.me/5569999058171?text=Ol%C3%A1!%20Vim%20pelo%20blog%20e%20quero%20um%20or%C3%A7amento%20de%20energia%20solar." target="_blank" rel="noopener" class="btn"><i class="fab fa-whatsapp"></i> Pedir orçamento no WhatsApp</a>
     </section>
     <footer>
-        <p>© 2026 Noroeste Engenharia - Energia Solar • Cacoal, RO</p>
-        <p>Instagram: <a href="https://www.instagram.com/noroeste_engenharia" target="_blank" rel="noopener">@noroeste_engenharia</a></p>
+        <div class="rodape">
+            <div>
+                <img src="/img/logo-noroeste.png" alt="Noroeste Engenharia" class="logo-rodape" width="133" height="44" loading="lazy">
+                <p>Projetos e instalações de energia solar em Cacoal e todo o estado de Rondônia, desde 2018.</p>
+            </div>
+            <div>
+                <h4>Contato</h4>
+                <p><i class="fab fa-whatsapp"></i> <a href="https://wa.me/5569999058171?text=Ol%C3%A1!%20Vim%20pelo%20blog%20e%20quero%20um%20or%C3%A7amento%20de%20energia%20solar." target="_blank" rel="noopener">(69) 99905-8171</a></p>
+                <p><i class="far fa-envelope"></i> <a href="mailto:contato@noroesteengenharia.com.br">contato@noroesteengenharia.com.br</a></p>
+                <p><i class="fab fa-instagram"></i> <a href="https://www.instagram.com/noroeste_engenharia" target="_blank" rel="noopener">@noroeste_engenharia</a></p>
+                <p><i class="fas fa-location-dot"></i> Rua Rio Negro, 1414, Floresta, Cacoal/RO</p>
+            </div>
+            <div>
+                <h4>Atendimento</h4>
+                <p>Segunda a sexta: 8h às 18h</p>
+                <p>Sábado: 8h às 12h</p>
+            </div>
+        </div>
+        <p class="copy">© 2026 Noroeste Engenharia • CNPJ 30.017.906/0001-80</p>
     </footer>
     <a href="https://wa.me/5569999058171?text=Ol%C3%A1!%20Vim%20pelo%20blog%20e%20quero%20um%20or%C3%A7amento%20de%20energia%20solar." target="_blank" rel="noopener" class="whatsapp-float" aria-label="Falar no WhatsApp">
         <i class="fab fa-whatsapp"></i>
