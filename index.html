@@ -98,13 +98,6 @@
             grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
             gap: 1.8rem;
         }
-        .instagram-media {
-            width: 100% !important;
-            max-width: 100% !important;
-            margin: 0 auto;
-            border-radius: 12px;
-            overflow: hidden;
-        }
         .whatsapp-float {
             position: fixed; bottom: 25px; right: 25px;
             background: #25D366; color: white;
@@ -168,6 +161,8 @@
         .galeria .destaque { display: flex; flex-direction: column; }
         .galeria .destaque a { display: block; flex: 1; min-height: 0; }
         .galeria .destaque img { height: 100%; aspect-ratio: auto; }
+        .galeria-hibridos img { aspect-ratio: 3 / 4; }
+        .intro-secao { text-align: center; max-width: 700px; margin: -1.5rem auto 2.2rem; font-size: 1.08rem; color: #444; }
         .nota-geracao { text-align: center; font-size: .82rem; color: #777; margin-top: 1rem; }
         /* Responsivo - Celular */
         @media (max-width: 1024px) { .galeria { grid-template-columns: repeat(3, 1fr); } }
@@ -263,13 +258,17 @@
         <p class="nota-geracao">Geração mensal aproximada, pela média de produção da região.</p>
         <p class="centro" style="margin-top:2rem;"><a href="https://www.instagram.com/noroeste_engenharia" target="_blank" rel="noopener" class="btn"><i class="fab fa-instagram"></i> Ver mais obras no Instagram</a></p>
     </section>
-    <!-- BATERIAS -->
+    <!-- BATERIAS: sistemas híbridos (pasta img/hibridos) -->
     <section id="backup" class="bg-claro">
-        <h2 class="section-title">Sistemas com Baterias e Backup</h2>
-        <div class="grid">
-            <div><blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/reel/DYHhXSHhg7c/" data-instgrm-version="14"></blockquote></div>
-            <div><blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/reel/DXwYhsKhlll/" data-instgrm-version="14"></blockquote></div>
+        <h2 class="section-title">Sistemas Híbridos com Bateria</h2>
+        <p class="intro-secao">Energia guardada na bateria para a sua casa ou empresa continuar funcionando quando falta luz da rede.</p>
+        <div class="galeria galeria-hibridos">
+            <figure><a href="/img/hibridos/hibrido-01.webp" target="_blank"><img src="/img/hibridos/hibrido-01.webp" alt="Sistema híbrido com bateria instalado pela Noroeste Engenharia" width="750" height="1000" loading="lazy"></a><figcaption><strong>Dois inversores híbridos com bateria</strong></figcaption></figure>
+            <figure><a href="/img/hibridos/hibrido-02.webp" target="_blank"><img src="/img/hibridos/hibrido-02.webp" alt="Sistema híbrido com bateria instalado pela Noroeste Engenharia" width="750" height="1000" loading="lazy"></a><figcaption><strong>Inversor híbrido com bateria</strong></figcaption></figure>
+            <figure><a href="/img/hibridos/hibrido-03.webp" target="_blank"><img src="/img/hibridos/hibrido-03.webp" alt="Sistema híbrido com bateria instalado pela Noroeste Engenharia" width="750" height="1000" loading="lazy"></a><figcaption><strong>Inversor híbrido com bateria</strong></figcaption></figure>
+            <figure><a href="/img/hibridos/hibrido-04.webp" target="_blank"><img src="/img/hibridos/hibrido-04.webp" alt="Sistema híbrido com bateria instalado pela Noroeste Engenharia" width="750" height="1000" loading="lazy"></a><figcaption><strong>Inversor híbrido com bateria</strong></figcaption></figure>
         </div>
+        <p class="centro" style="margin-top:2rem;"><a href="https://wa.me/5569999058171?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20quero%20saber%20sobre%20sistema%20com%20bateria." target="_blank" rel="noopener" class="btn"><i class="fab fa-whatsapp"></i> Quero um sistema com bateria</a></p>
     </section>
     <!-- BLOG: só as 3 matérias mais recentes. O blog completo (Soro) fica em /blog/ -->
     <section id="blog">
@@ -344,7 +343,6 @@
                 .catch(function () { /* se falhar, fica só o botão VER BLOG */ });
         })();
     </script>
-    <script async src="//www.instagram.com/embed.js"></script>
     <script>
         function enviarParaWhatsApp(e) {
             e.preventDefault();
